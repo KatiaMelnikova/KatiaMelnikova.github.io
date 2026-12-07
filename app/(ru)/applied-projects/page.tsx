@@ -74,7 +74,7 @@ export default function AppliedProjectsPage() {
     {
       period: "2025-2026",
       title: "Онлайн-ресурс «Устная история.Перезагрузка»",
-      titleLink: "https://oral-history-reload.vercel.app",
+      titleLink: "https://oral-history.eusp.org/",
       description: "При поддержке Фонда Потанина в рамках конкурса для преподавателей магистратуры. No ГК25-000864",
       role: "Создатель",
     },
