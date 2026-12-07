@@ -1,9 +1,13 @@
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
-const slugs = ['', 'cv', 'teaching', 'publications', 'projects', 'applied-projects', 'contacts', 'oral-history', 'border-anthropology', 'heritage-anxiety', 'museum-anthropology'];
+const sharedSlugs = ['', 'cv', 'teaching', 'publications', 'projects', 'applied-projects', 'contacts', 'border-anthropology', 'heritage-anxiety', 'museum-anthropology'];
+const slugsByLang = {
+  ru: [...sharedSlugs, 'oral-history-about'],
+  en: [...sharedSlugs, 'oral-history'],
+};
 let pages = 0, links = 0;
-for (const lang of ['ru','en']) for (const slug of slugs) {
+for (const lang of ['ru','en']) for (const slug of slugsByLang[lang]) {
   const route = `${lang==='en'?'/en':''}/${slug?slug+'/':''}`;
   const file = join('out', route, 'index.html');
   assert(existsSync(file), `Missing page: ${route}`);
