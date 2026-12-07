@@ -141,4 +141,4 @@ export default function OralHistoryPage() {
   )
 }
 
-export const metadata = { title: "Устная история", alternates: { canonical: "/oral-history/", languages: { ru: "/oral-history/", en: "/en/oral-history/" } } }
+export const metadata = { title: "Устная история", alternates: { canonical: "/oral-history-about/", languages: { ru: "/oral-history-about/", en: "/en/oral-history/" } } }

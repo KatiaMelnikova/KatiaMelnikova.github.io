@@ -6,7 +6,7 @@ export default function Home() {
     {
       title: "Устная история",
       imageSrc: "/images/oral-history-preview.png",
-      href: "/oral-history",
+      href: "/oral-history-about",
     },
     {
       title: "Антропология границ и пограничья",
