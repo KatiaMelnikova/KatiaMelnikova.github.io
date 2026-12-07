@@ -45,7 +45,7 @@ export default function OralHistoryPage() {
               <p className="font-medium text-sm md:text-base leading-relaxed">
               Я преподаю устную историю уже очень много лет, и благодаря поддержке фонда Потанина у меня появилась возможность провести ревизию этого курса и сделать небольшой 
               <a
-                  href="https://oral-history-reload.vercel.app"
+                  href="https://oral-history.eusp.org/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-blue-600 hover:text-blue-800 hover:underline"
@@ -94,6 +94,17 @@ export default function OralHistoryPage() {
               Публичные лекции, мастерские и выступления
             </h2>
             <div className="space-y-3 md:space-y-4">
+              <p className="font-medium text-sm md:text-base leading-relaxed">
+                <a
+                  href="https://vkvideo.ru/live-63049217_456240010"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 hover:text-blue-800 hover:underline"
+                >
+                  Круглый стол «Устная история в музее: между исследованием и практикой»
+                </a>{" "}
+                в рамках конференции «Музей в городе — город в музее». Музей Москвы. 2026 г.
+              </p>
               <p className="font-medium text-sm md:text-base leading-relaxed">
                 Круглый стол «Затменный архив: Опыт». Дом Радио, 2025.
               </p>

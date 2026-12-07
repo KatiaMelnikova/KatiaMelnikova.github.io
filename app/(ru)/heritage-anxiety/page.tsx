@@ -130,6 +130,18 @@ export default function HeritageAnxietyPage() {
               <h2 className="text-lg md:text-xl font-semibold mb-3 md:mb-4 border-b pb-2"> Публичные лекции, мастерские и выступления: </h2>
               <div className="space-y-3 md:space-y-4">
                 <p className="font-medium text-sm md:text-base leading-relaxed">
+                  <a
+                    href="https://arzamas.academy/offline/spectacles/proshloe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-600 hover:text-blue-800 hover:underline"
+                  >
+                    Открытая лекция проекта Arzamas "Зачем нужно прошлое?"
+                  </a>. Приурочена к гастролям совместного спектакля «Реставратор: Человек — Судьба — Искусство»
+                  (12+) Владимиро-Суздальского музея-заповедника и театрального товарищества «Завод» в рамках
+                  программы Фонда Потанина «Города. Музеи. Сцены».
+                </p>
+                <p className="font-medium text-sm md:text-base leading-relaxed">
                   «Кто и зачем сохраняет наследие?». Дискуссия с Ксенией Сидориной и членами команды «Гэнгъ» в рамках летнего фестиваля книжного соседства 
                   <a
                     href="https://okrug.eusp.org/"

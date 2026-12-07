@@ -357,6 +357,45 @@ export default function PublicationsPage() {
             <div className="space-y-3 md:space-y-4">
               <div>
                 <p className="font-medium text-sm md:text-base leading-relaxed">
+                  <a
+                    href="https://arzamas.academy/offline/spectacles/proshloe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-600 hover:text-blue-800 hover:underline"
+                  >
+                    Открытая лекция проекта Arzamas "Зачем нужно прошлое?"
+                  </a>. Приурочена к гастролям совместного спектакля «Реставратор: Человек — Судьба — Искусство»
+                  (12+) Владимиро-Суздальского музея-заповедника и театрального товарищества «Завод» в рамках
+                  программы Фонда Потанина «Города. Музеи. Сцены».
+                </p>
+              </div>
+              <div>
+                <p className="font-medium text-sm md:text-base leading-relaxed">
+                  <a
+                    href="https://vkvideo.ru/live-63049217_456240010"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-600 hover:text-blue-800 hover:underline"
+                  >
+                    Круглый стол «Устная история в музее: между исследованием и практикой»
+                  </a>{" "}
+                  в рамках конференции «Музей в городе — город в музее». Музей Москвы. 2026 г.
+                </p>
+              </div>
+              <div>
+                <p className="font-medium text-sm md:text-base leading-relaxed">
+                  <a
+                    href="https://vkvideo.ru/video-227560307_456239179"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-600 hover:text-blue-800 hover:underline"
+                  >
+                    Подкаст "Антрополе" - "Больше не деревня: новая сельскость"
+                  </a>.
+                </p>
+              </div>
+              <div>
+                <p className="font-medium text-sm md:text-base leading-relaxed">
                   Круглый стол «Затменный архив: Опыт». Дом Радио, 2025.
                 </p>
               </div>
